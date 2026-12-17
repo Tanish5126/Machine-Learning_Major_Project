@@ -1,0 +1,51 @@
+{
+  "dataset_seed": 42,
+  "dataset_size": 500,
+  "training_records": 400,
+  "testing_records": 100,
+  "features": [
+    "soil_nitrogen",
+    "organic_carbon",
+    "field_area",
+    "crop_stage"
+  ],
+  "target": "urea_applied",
+  "units": {
+    "soil_nitrogen": "kg/ha",
+    "organic_carbon": "%",
+    "field_area": "ha",
+    "crop_stage": "categorical",
+    "urea_applied": "kg/ha"
+  },
+  "crop_stages": [
+    "Sowing",
+    "Crown Root Initiation",
+    "Tillering",
+    "Jointing",
+    "Grain Filling"
+  ],
+  "selected_model": "Degree 2 Polynomial Regression",
+  "selection_reason": "Lowest test RMSE on the shared holdout set.",
+  "test_rmse_kg_ha": {
+    "Linear Regression": 8.52743452422845,
+    "Degree 2 Polynomial Regression": 3.632394848503358
+  },
+  "training_ranges": {
+    "soil_nitrogen": {
+      "min": 152.4,
+      "max": 599.6
+    },
+    "organic_carbon": {
+      "min": 0.2,
+      "max": 1.2
+    },
+    "field_area": {
+      "min": 0.5,
+      "max": 5.0
+    }
+  },
+  "safe_upper_limit_kg_ha": 130.0,
+  "python_version": "3.11.18",
+  "scikit_learn_version": "1.6.1",
+  "data_note": "Trained on synthetic wheat field records for academic demonstration."
+}

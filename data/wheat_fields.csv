@@ -1,0 +1,501 @@
+soil_nitrogen,organic_carbon,field_area,crop_stage,urea_applied
+215.8,0.91,0.7,Tillering,99.52
+285.4,0.71,0.5,Tillering,83.58
+464.9,0.68,3.53,Grain Filling,4.69
+491.3,0.95,1.12,Crown Root Initiation,70.23
+354.3,0.44,1.02,Tillering,84.12
+178.7,0.94,4.31,Sowing,89.29
+163.0,1.18,1.07,Grain Filling,10.03
+499.8,0.44,3.05,Tillering,70.62
+435.6,0.73,2.69,Grain Filling,6.59
+277.8,0.7,4.84,Grain Filling,11.04
+419.7,0.94,1.49,Crown Root Initiation,82.56
+399.6,0.51,3.55,Sowing,74.44
+219.4,0.97,3.82,Sowing,87.46
+434.8,1.07,1.72,Jointing,35.03
+214.8,1.07,3.7,Tillering,99.19
+567.4,0.85,3.54,Tillering,47.15
+350.8,0.51,1.8,Sowing,72.66
+341.6,1.04,4.68,Tillering,73.21
+436.7,0.54,4.71,Jointing,37.23
+415.9,0.25,4.89,Crown Root Initiation,98.16
+433.6,0.48,2.34,Sowing,62.67
+203.6,0.32,0.98,Grain Filling,11.59
+582.9,0.82,1.25,Sowing,43.72
+275.1,0.52,2.84,Grain Filling,8.08
+569.9,0.26,1.46,Tillering,55.51
+316.9,0.27,3.47,Sowing,83.16
+246.6,0.54,4.44,Sowing,90.62
+272.5,0.31,2.26,Crown Root Initiation,122.89
+287.1,0.81,2.79,Grain Filling,16.04
+457.1,0.96,4.37,Sowing,60.31
+543.6,0.79,3.45,Crown Root Initiation,61.2
+443.7,0.22,4.45,Jointing,45.41
+551.3,0.33,1.49,Crown Root Initiation,75.53
+189.5,0.77,0.68,Jointing,60.45
+536.4,1.12,1.08,Sowing,41.06
+551.9,0.8,2.89,Sowing,48.21
+372.3,0.61,2.98,Crown Root Initiation,91.82
+322.5,0.81,3.35,Jointing,49.96
+337.1,0.66,1.29,Crown Root Initiation,99.93
+254.7,1.06,2.12,Tillering,87.52
+219.0,1.11,4.43,Crown Root Initiation,115.75
+299.2,0.2,3.87,Crown Root Initiation,120.91
+452.1,1.0,1.13,Jointing,38.26
+344.4,0.32,1.72,Crown Root Initiation,101.43
+501.3,0.43,3.54,Sowing,58.58
+465.1,1.04,3.45,Sowing,56.15
+196.5,0.76,3.44,Crown Root Initiation,126.19
+204.9,1.15,4.27,Jointing,53.93
+436.4,0.73,2.2,Grain Filling,4.21
+414.4,1.0,4.96,Crown Root Initiation,79.6
+203.9,0.93,2.2,Jointing,57.79
+335.7,0.63,1.42,Tillering,82.44
+421.4,0.53,3.25,Tillering,70.04
+591.0,0.98,1.52,Grain Filling,4.0
+591.1,0.91,4.61,Grain Filling,6.1
+521.8,0.6,1.15,Crown Root Initiation,74.36
+271.7,0.22,4.76,Jointing,55.99
+504.3,1.12,2.43,Grain Filling,7.33
+478.4,0.78,2.43,Jointing,31.24
+338.6,0.25,3.14,Tillering,83.06
+397.1,0.64,3.37,Grain Filling,6.41
+226.8,1.12,5.0,Crown Root Initiation,110.37
+427.3,0.38,4.08,Jointing,35.53
+425.2,1.05,2.92,Grain Filling,8.52
+448.9,0.7,1.6,Sowing,58.55
+156.3,0.48,0.62,Tillering,118.29
+300.1,0.3,1.35,Jointing,49.83
+569.1,0.94,3.51,Jointing,20.59
+405.9,0.69,1.41,Sowing,68.48
+238.4,0.85,1.8,Crown Root Initiation,120.12
+297.4,1.1,3.56,Jointing,45.79
+287.7,1.17,3.29,Crown Root Initiation,101.61
+527.1,0.96,1.21,Grain Filling,0.25
+399.7,0.54,1.16,Crown Root Initiation,94.02
+400.7,1.05,3.34,Sowing,56.72
+485.3,1.1,4.71,Grain Filling,5.66
+291.5,0.58,4.14,Jointing,51.75
+581.4,0.88,2.58,Crown Root Initiation,60.82
+391.2,1.09,3.9,Jointing,35.29
+463.3,0.65,3.4,Sowing,56.34
+476.6,1.18,3.17,Jointing,29.72
+578.8,0.61,0.92,Crown Root Initiation,69.27
+255.3,0.97,4.71,Sowing,77.35
+599.6,0.49,3.69,Grain Filling,7.56
+477.1,0.79,2.46,Crown Root Initiation,76.66
+598.7,1.16,1.35,Grain Filling,6.22
+442.2,1.15,2.46,Grain Filling,5.82
+511.9,1.1,2.23,Tillering,52.09
+282.1,1.11,2.95,Sowing,76.86
+159.7,0.23,4.52,Crown Root Initiation,148.12
+503.1,0.5,2.4,Tillering,69.18
+219.1,0.23,4.9,Tillering,105.94
+418.2,0.58,3.56,Tillering,69.36
+169.1,0.73,4.1,Grain Filling,11.74
+499.5,0.34,2.95,Grain Filling,13.93
+191.3,1.14,2.07,Grain Filling,16.2
+441.6,0.95,4.2,Grain Filling,8.77
+571.6,0.48,2.52,Crown Root Initiation,68.21
+507.8,1.09,3.23,Jointing,23.27
+362.0,0.44,3.25,Sowing,65.78
+228.6,0.77,2.21,Tillering,96.46
+298.4,0.99,2.75,Crown Root Initiation,95.32
+235.3,0.41,3.41,Sowing,89.46
+197.9,0.45,4.4,Grain Filling,12.91
+205.7,0.3,3.04,Tillering,109.8
+160.3,0.31,1.93,Crown Root Initiation,148.74
+486.9,0.57,1.44,Crown Root Initiation,78.43
+211.8,0.21,0.95,Jointing,61.58
+256.5,0.65,2.44,Tillering,95.38
+575.7,0.6,2.41,Jointing,31.3
+587.3,0.52,2.98,Tillering,49.83
+491.1,1.06,4.52,Sowing,50.43
+517.5,0.53,3.89,Tillering,58.21
+417.5,0.66,4.99,Tillering,65.66
+230.7,0.73,1.37,Crown Root Initiation,117.45
+388.8,0.2,0.75,Tillering,74.48
+312.8,0.9,1.48,Sowing,71.3
+471.9,0.99,1.72,Tillering,56.51
+174.0,0.79,2.29,Tillering,105.39
+203.1,1.18,4.37,Sowing,88.24
+371.5,0.58,3.61,Jointing,45.15
+407.6,0.74,3.97,Grain Filling,5.8
+558.9,0.68,0.53,Crown Root Initiation,65.76
+239.2,0.5,4.55,Grain Filling,17.24
+363.4,0.54,4.92,Grain Filling,8.07
+383.5,0.22,0.89,Crown Root Initiation,95.95
+417.2,0.61,3.04,Jointing,38.66
+205.2,0.44,4.44,Crown Root Initiation,135.74
+411.5,0.87,4.22,Tillering,62.04
+449.6,0.96,4.24,Grain Filling,10.5
+462.7,0.6,2.91,Jointing,37.57
+364.1,0.36,2.34,Sowing,71.57
+412.8,0.98,3.49,Crown Root Initiation,85.23
+464.2,0.6,0.66,Grain Filling,5.05
+173.4,0.61,3.46,Tillering,107.4
+501.1,1.14,2.91,Jointing,31.6
+227.1,0.4,4.27,Jointing,52.41
+251.5,0.25,2.61,Grain Filling,10.53
+390.9,0.86,4.04,Jointing,36.49
+552.1,0.4,1.04,Crown Root Initiation,75.39
+521.4,0.48,2.91,Jointing,33.63
+173.2,0.74,2.24,Grain Filling,14.27
+553.3,1.1,4.46,Crown Root Initiation,57.75
+216.8,0.75,3.75,Grain Filling,15.51
+349.5,0.53,2.04,Sowing,73.7
+262.2,0.8,3.35,Tillering,86.39
+261.5,0.68,3.29,Tillering,92.17
+381.4,0.79,1.66,Jointing,37.7
+334.0,1.19,2.4,Grain Filling,5.6
+210.5,0.52,3.03,Jointing,56.48
+279.7,0.28,4.0,Sowing,87.91
+447.7,0.54,4.2,Crown Root Initiation,85.76
+222.6,0.39,2.66,Sowing,96.75
+356.3,0.39,3.05,Jointing,47.96
+174.9,0.44,4.87,Tillering,111.64
+209.3,0.99,3.21,Tillering,96.83
+512.1,0.65,1.97,Sowing,54.89
+543.8,0.97,4.4,Tillering,47.14
+575.7,0.33,1.32,Grain Filling,1.74
+170.2,0.59,3.88,Crown Root Initiation,142.2
+464.9,0.96,2.01,Crown Root Initiation,74.24
+268.1,0.74,3.44,Crown Root Initiation,111.88
+342.6,0.67,2.47,Grain Filling,10.33
+337.3,0.56,4.7,Tillering,80.3
+213.2,0.51,1.47,Tillering,102.14
+497.4,0.57,3.25,Grain Filling,5.67
+213.1,0.87,0.93,Crown Root Initiation,122.87
+377.0,0.32,2.82,Grain Filling,11.93
+236.9,0.61,0.78,Grain Filling,12.38
+443.4,0.46,0.95,Tillering,68.06
+380.7,0.48,3.48,Grain Filling,8.38
+498.3,0.94,0.78,Sowing,53.11
+327.1,1.05,1.94,Tillering,78.45
+195.8,0.8,3.06,Tillering,104.54
+545.6,0.85,1.79,Grain Filling,7.19
+363.4,0.23,1.35,Grain Filling,9.81
+338.3,1.12,0.73,Grain Filling,4.09
+193.4,0.93,4.99,Crown Root Initiation,128.34
+500.3,0.32,3.47,Sowing,62.12
+174.5,1.07,3.32,Grain Filling,11.78
+189.4,0.83,4.17,Sowing,95.91
+540.5,0.69,1.69,Tillering,60.48
+404.2,1.06,1.78,Jointing,37.3
+202.0,0.31,2.74,Tillering,109.41
+239.9,1.01,3.03,Tillering,90.87
+271.8,0.65,1.38,Grain Filling,13.77
+163.9,0.57,0.6,Sowing,95.61
+347.5,0.88,2.71,Crown Root Initiation,94.66
+458.7,0.3,0.77,Jointing,41.97
+480.6,0.38,1.19,Grain Filling,10.51
+445.3,0.3,3.67,Grain Filling,11.61
+155.5,0.95,4.26,Jointing,61.77
+358.3,0.34,4.67,Jointing,46.67
+214.4,0.27,2.96,Grain Filling,16.23
+190.7,1.1,4.29,Grain Filling,10.88
+365.0,0.2,2.27,Jointing,46.57
+241.1,0.85,2.4,Crown Root Initiation,116.63
+439.1,0.91,2.25,Tillering,62.8
+446.0,0.3,2.58,Jointing,38.19
+292.2,0.65,1.29,Crown Root Initiation,112.94
+198.5,0.47,0.66,Crown Root Initiation,136.73
+419.8,0.72,1.24,Jointing,37.84
+581.5,1.0,4.15,Jointing,26.98
+562.4,0.25,2.73,Jointing,36.43
+434.2,1.03,2.52,Sowing,60.94
+289.7,0.25,1.96,Tillering,93.34
+502.8,0.54,2.0,Sowing,60.61
+495.9,0.6,3.99,Crown Root Initiation,74.81
+431.7,0.2,3.34,Grain Filling,6.28
+194.6,0.28,1.94,Tillering,109.35
+524.5,0.34,0.59,Sowing,56.42
+475.1,0.38,3.94,Sowing,56.14
+169.7,1.2,2.15,Sowing,86.97
+500.5,0.94,1.47,Jointing,27.42
+258.4,1.1,2.27,Crown Root Initiation,111.98
+473.0,0.59,3.68,Jointing,36.25
+580.0,1.16,3.41,Tillering,46.46
+252.1,0.37,2.48,Sowing,92.92
+590.8,0.22,0.93,Tillering,63.12
+224.1,0.8,2.77,Crown Root Initiation,122.93
+207.7,0.69,3.77,Sowing,88.5
+520.2,0.48,4.78,Sowing,48.49
+433.5,0.3,4.9,Grain Filling,6.4
+547.9,0.45,3.28,Grain Filling,9.12
+577.0,0.47,4.33,Jointing,35.45
+276.6,0.7,1.95,Sowing,79.0
+292.3,0.41,4.02,Grain Filling,10.06
+571.2,0.71,2.19,Jointing,27.71
+346.5,0.74,2.3,Sowing,73.21
+240.0,0.67,3.51,Sowing,88.14
+319.4,0.4,4.81,Jointing,45.86
+209.0,0.76,1.92,Tillering,103.14
+269.6,1.1,4.09,Crown Root Initiation,103.37
+494.2,0.84,3.31,Sowing,51.66
+366.4,0.79,2.6,Jointing,42.35
+292.7,0.5,4.19,Crown Root Initiation,115.28
+316.9,0.92,4.37,Crown Root Initiation,103.64
+523.4,1.01,4.2,Crown Root Initiation,57.33
+472.6,0.98,3.98,Crown Root Initiation,70.32
+500.4,1.16,1.12,Crown Root Initiation,61.45
+497.4,0.83,1.29,Crown Root Initiation,67.4
+414.7,0.44,1.03,Jointing,40.83
+381.8,0.77,3.82,Crown Root Initiation,89.04
+523.2,0.2,4.37,Tillering,61.66
+469.5,0.45,3.06,Grain Filling,5.23
+502.8,0.69,4.76,Grain Filling,6.72
+276.6,1.05,0.74,Crown Root Initiation,114.21
+285.7,0.21,3.14,Sowing,84.13
+152.4,0.82,2.55,Grain Filling,12.92
+192.8,1.16,1.03,Jointing,57.25
+375.5,0.22,2.55,Sowing,76.93
+448.3,0.24,4.53,Tillering,71.38
+212.9,0.63,1.61,Sowing,93.28
+377.8,0.68,2.38,Tillering,72.61
+416.0,1.05,3.13,Tillering,58.81
+451.4,1.04,1.07,Sowing,50.15
+161.2,0.45,2.61,Tillering,112.69
+596.6,0.7,2.16,Crown Root Initiation,64.93
+410.6,1.18,4.7,Crown Root Initiation,77.64
+328.9,1.16,0.8,Tillering,72.69
+313.9,1.18,2.32,Jointing,39.31
+385.7,1.0,2.53,Tillering,66.61
+253.6,0.39,4.2,Crown Root Initiation,126.9
+407.1,1.18,4.67,Tillering,64.09
+331.8,0.45,4.72,Grain Filling,5.97
+344.1,0.84,4.35,Grain Filling,12.74
+572.0,0.25,4.24,Crown Root Initiation,78.48
+240.8,0.41,4.89,Grain Filling,11.38
+385.2,0.67,0.61,Jointing,40.35
+531.9,1.04,1.99,Jointing,30.11
+473.8,0.55,4.06,Crown Root Initiation,84.49
+258.4,1.15,4.08,Grain Filling,5.59
+467.3,0.24,1.78,Sowing,59.49
+456.3,0.2,1.08,Tillering,71.15
+199.1,0.62,1.11,Tillering,104.98
+166.2,0.35,3.37,Grain Filling,13.87
+454.9,0.98,2.69,Tillering,59.42
+338.4,1.1,2.85,Jointing,43.37
+370.8,1.0,4.04,Crown Root Initiation,91.87
+199.8,0.68,1.9,Grain Filling,16.53
+332.9,0.73,4.61,Sowing,75.88
+410.1,1.15,3.44,Grain Filling,7.95
+407.6,0.54,4.54,Grain Filling,6.91
+369.0,0.94,2.09,Crown Root Initiation,89.93
+571.2,0.9,3.89,Crown Root Initiation,60.59
+446.7,0.5,0.5,Crown Root Initiation,81.3
+215.3,0.63,2.93,Grain Filling,16.29
+443.6,0.99,3.42,Grain Filling,2.58
+532.7,0.88,0.7,Jointing,31.55
+485.1,0.89,3.03,Sowing,50.54
+554.3,0.4,2.05,Jointing,32.32
+208.5,0.73,2.04,Sowing,92.99
+270.1,1.06,1.95,Crown Root Initiation,110.66
+285.9,0.67,2.5,Grain Filling,13.54
+399.8,0.27,2.64,Tillering,79.5
+407.6,1.11,1.87,Jointing,35.71
+278.1,0.39,1.27,Tillering,91.96
+153.3,0.35,1.08,Sowing,108.96
+498.4,1.07,1.46,Jointing,32.4
+399.1,0.87,4.89,Sowing,65.78
+566.2,0.24,4.51,Tillering,61.88
+318.4,0.98,4.5,Tillering,81.31
+202.7,0.98,3.28,Jointing,58.78
+550.9,0.27,3.88,Crown Root Initiation,72.45
+214.7,0.34,4.77,Tillering,112.18
+439.7,0.26,2.63,Sowing,67.27
+586.8,0.35,4.96,Sowing,51.58
+225.1,0.6,4.29,Sowing,91.08
+522.4,0.21,0.68,Sowing,58.13
+293.1,0.82,1.37,Tillering,80.85
+424.9,0.6,4.98,Grain Filling,5.61
+492.5,0.51,4.65,Sowing,53.74
+229.5,0.49,4.91,Crown Root Initiation,123.27
+347.5,1.09,2.56,Sowing,63.54
+571.3,0.59,3.43,Jointing,30.86
+215.0,0.28,3.59,Crown Root Initiation,138.24
+559.8,0.75,4.87,Grain Filling,1.88
+524.7,0.76,3.5,Sowing,48.54
+283.6,0.82,3.85,Jointing,45.51
+500.8,0.93,3.75,Tillering,51.81
+354.4,1.08,1.2,Jointing,38.13
+180.0,0.25,2.87,Tillering,116.06
+556.2,0.55,2.2,Tillering,57.48
+450.8,0.28,4.79,Sowing,61.93
+203.3,0.36,4.56,Jointing,59.94
+521.1,0.35,2.31,Tillering,58.48
+573.3,0.36,1.53,Grain Filling,4.41
+482.5,0.39,2.85,Tillering,61.46
+197.7,0.72,0.77,Tillering,105.52
+567.5,0.5,4.69,Grain Filling,10.29
+323.3,0.89,3.19,Jointing,41.03
+369.9,0.63,1.46,Tillering,73.6
+345.8,1.12,2.59,Crown Root Initiation,85.12
+529.6,0.23,2.06,Tillering,67.14
+252.3,0.37,1.3,Sowing,90.27
+510.4,0.94,2.51,Grain Filling,8.63
+404.6,0.99,2.64,Grain Filling,14.57
+465.9,0.82,0.77,Grain Filling,8.11
+168.7,1.18,2.41,Crown Root Initiation,126.11
+192.4,0.72,3.35,Sowing,97.79
+564.4,1.12,3.1,Tillering,48.34
+540.4,0.52,0.98,Tillering,50.89
+176.2,1.05,4.34,Sowing,98.37
+375.3,0.36,4.23,Tillering,80.26
+435.3,0.66,4.71,Tillering,66.95
+503.7,1.04,1.94,Sowing,44.02
+347.1,0.52,4.42,Jointing,45.5
+309.5,0.57,3.87,Sowing,80.84
+535.9,0.33,4.22,Jointing,31.58
+333.8,1.04,3.25,Sowing,69.29
+594.0,0.58,0.68,Jointing,22.99
+210.3,1.12,2.74,Grain Filling,16.11
+315.4,0.78,0.52,Jointing,51.55
+158.0,0.59,1.29,Tillering,107.28
+166.3,1.05,2.67,Grain Filling,17.7
+566.3,1.02,2.82,Crown Root Initiation,54.4
+316.7,0.84,4.58,Sowing,70.66
+160.2,1.12,4.9,Sowing,98.08
+435.6,0.85,1.94,Sowing,57.22
+290.6,1.19,3.48,Sowing,73.09
+508.6,0.31,1.94,Tillering,63.25
+209.4,0.93,4.84,Jointing,49.37
+389.7,0.43,3.04,Jointing,38.95
+462.4,1.19,3.91,Tillering,54.61
+378.8,0.41,1.26,Grain Filling,12.53
+469.3,0.44,4.39,Grain Filling,10.39
+513.7,1.2,2.93,Crown Root Initiation,66.32
+516.3,0.3,4.66,Sowing,59.2
+361.3,0.21,2.39,Sowing,76.68
+571.3,0.8,0.66,Jointing,28.19
+442.6,1.08,4.89,Grain Filling,6.04
+411.5,0.24,0.93,Crown Root Initiation,97.46
+269.9,0.71,0.74,Jointing,48.46
+187.2,1.07,3.53,Crown Root Initiation,121.33
+480.7,0.81,3.99,Jointing,28.52
+452.5,0.55,0.8,Crown Root Initiation,86.23
+282.9,0.4,4.62,Jointing,56.17
+352.7,0.32,2.57,Sowing,71.85
+278.9,0.3,1.27,Tillering,94.29
+384.3,0.71,4.11,Crown Root Initiation,92.98
+432.3,0.24,4.48,Crown Root Initiation,95.61
+335.3,0.39,2.65,Grain Filling,8.79
+280.9,0.34,2.28,Crown Root Initiation,116.37
+504.1,0.38,1.74,Sowing,61.14
+337.6,0.22,4.66,Jointing,50.21
+192.8,0.96,1.34,Jointing,55.34
+360.0,1.16,4.76,Sowing,65.59
+437.8,0.37,3.51,Jointing,43.26
+232.6,1.09,0.91,Grain Filling,2.64
+216.5,1.09,0.86,Jointing,52.92
+188.0,1.19,4.25,Crown Root Initiation,123.39
+292.7,0.67,1.53,Grain Filling,4.89
+510.9,0.37,1.25,Tillering,70.24
+224.5,0.21,4.13,Tillering,107.22
+566.2,0.52,2.99,Tillering,53.16
+357.8,0.54,3.93,Sowing,70.6
+567.0,1.04,3.2,Sowing,45.45
+422.7,0.71,2.11,Tillering,68.84
+166.8,0.28,1.26,Crown Root Initiation,150.02
+563.3,0.46,0.78,Grain Filling,4.11
+525.1,0.42,2.58,Tillering,58.72
+197.4,1.13,4.19,Tillering,94.29
+297.8,0.49,0.52,Jointing,43.5
+296.6,0.59,2.79,Sowing,78.81
+206.2,1.14,1.48,Grain Filling,7.62
+253.3,0.76,0.72,Tillering,90.41
+172.2,1.01,2.26,Tillering,100.85
+398.8,0.61,2.44,Jointing,39.51
+493.1,0.94,0.94,Jointing,33.66
+201.5,0.69,3.66,Sowing,87.99
+198.9,1.05,2.9,Crown Root Initiation,120.25
+502.2,0.97,0.73,Crown Root Initiation,72.89
+414.7,0.94,3.17,Grain Filling,4.82
+533.0,1.06,3.15,Tillering,49.5
+363.1,0.82,2.37,Crown Root Initiation,92.83
+190.5,0.83,3.85,Sowing,92.7
+463.8,0.7,1.19,Sowing,59.05
+512.0,0.9,0.95,Tillering,55.41
+535.5,0.93,0.81,Crown Root Initiation,60.71
+401.6,0.96,2.3,Sowing,64.41
+534.0,0.68,2.5,Sowing,53.73
+510.7,0.45,2.26,Grain Filling,8.9
+537.3,0.88,4.84,Jointing,28.39
+359.7,0.41,4.43,Jointing,46.82
+553.7,1.18,4.75,Grain Filling,2.28
+360.3,0.41,1.43,Tillering,80.45
+324.4,0.59,1.39,Sowing,70.42
+188.0,0.62,4.45,Jointing,58.44
+512.0,0.8,2.18,Jointing,34.92
+578.0,0.33,1.86,Jointing,29.02
+346.7,1.19,0.91,Sowing,62.55
+219.8,1.05,0.72,Grain Filling,15.38
+355.1,0.75,1.19,Crown Root Initiation,96.82
+556.2,0.64,1.37,Crown Root Initiation,63.38
+247.9,1.02,0.8,Grain Filling,11.88
+457.4,0.51,2.31,Sowing,61.91
+486.1,0.95,1.12,Crown Root Initiation,70.35
+447.9,0.79,2.7,Sowing,52.97
+204.8,0.64,1.67,Tillering,103.84
+321.5,0.8,1.66,Sowing,72.74
+175.8,0.78,4.01,Grain Filling,9.13
+449.2,1.11,1.12,Sowing,46.85
+533.0,0.46,1.56,Grain Filling,6.1
+442.4,0.69,1.0,Crown Root Initiation,82.71
+502.2,0.29,4.92,Jointing,37.46
+526.6,0.31,0.92,Grain Filling,10.22
+168.1,0.97,1.43,Grain Filling,12.77
+306.1,0.57,3.78,Crown Root Initiation,107.78
+212.9,1.19,4.75,Jointing,60.47
+407.3,0.43,4.2,Crown Root Initiation,90.28
+501.6,0.25,4.86,Grain Filling,12.92
+241.1,0.75,2.73,Jointing,53.53
+314.9,0.33,0.67,Jointing,54.22
+312.3,1.19,2.06,Grain Filling,9.0
+254.7,1.19,3.11,Jointing,44.07
+227.9,0.36,4.77,Grain Filling,4.78
+586.1,0.92,4.28,Crown Root Initiation,54.99
+256.5,0.88,1.05,Tillering,86.86
+279.7,0.45,1.22,Jointing,55.89
+562.2,1.09,3.44,Crown Root Initiation,57.75
+286.8,0.26,3.58,Sowing,86.79
+159.5,0.82,2.72,Tillering,108.36
+237.6,0.56,1.86,Sowing,87.62
+212.9,0.79,2.94,Sowing,89.41
+367.0,0.91,2.41,Crown Root Initiation,91.83
+257.3,0.36,0.9,Grain Filling,9.69
+318.1,0.62,2.29,Crown Root Initiation,106.18
+458.6,0.74,0.62,Jointing,36.3
+285.6,0.33,1.94,Grain Filling,15.73
+485.7,0.43,4.34,Tillering,65.62
+422.7,0.37,2.13,Grain Filling,3.63
+509.7,1.08,2.59,Jointing,31.81
+352.2,1.07,1.02,Crown Root Initiation,86.83
+265.2,1.2,1.66,Crown Root Initiation,105.0
+356.5,0.49,4.6,Sowing,71.82
+589.0,1.0,2.27,Sowing,40.93
+169.6,0.45,2.11,Tillering,111.56
+415.5,0.35,2.38,Jointing,42.67
+532.2,1.05,0.85,Grain Filling,7.05
+493.8,0.93,2.84,Jointing,33.47
+192.5,1.16,4.96,Crown Root Initiation,124.87
+584.8,0.31,1.38,Tillering,52.84
+426.5,0.77,4.35,Jointing,36.67
+318.1,0.52,1.98,Tillering,87.16
+399.3,0.44,1.19,Crown Root Initiation,95.92
+231.7,1.12,2.34,Tillering,94.41
+365.7,0.67,4.97,Jointing,38.79
+585.4,0.91,3.74,Sowing,42.46
+289.6,0.5,3.81,Crown Root Initiation,115.17
+218.5,1.13,1.58,Sowing,79.4
+510.4,0.72,2.67,Jointing,31.56
+220.9,0.92,4.88,Jointing,55.61
+264.0,0.88,2.16,Jointing,50.1
+320.8,1.08,3.03,Jointing,39.0
+349.0,0.72,2.29,Jointing,39.97
+427.3,0.54,1.41,Grain Filling,10.5
+356.4,0.72,2.47,Grain Filling,13.13
+377.0,0.36,0.96,Tillering,79.77
+404.4,1.04,1.65,Sowing,58.51
+524.0,0.53,4.89,Crown Root Initiation,73.56

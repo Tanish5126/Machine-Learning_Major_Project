@@ -1,0 +1,11 @@
+test_id,scenario,soil_nitrogen,organic_carbon,field_area,crop_stage,expected_raw_rate_kg_ha,app_raw_rate_kg_ha,expected_rate_kg_ha,app_rate_kg_ha,expected_total_kg,app_total_kg,expected_upper_limit_warning,actual_upper_limit_warning,expected_range_warning,actual_range_warning,status
+TC01,Normal Sowing,300,0.60,2.00,Sowing,78.54,78.54,78.54,78.54,157.08,157.08,False,False,,,PASS
+TC02,Normal Crown Root Initiation,300,0.60,2.00,Crown Root Initiation,110.72,110.72,110.72,110.72,221.44,221.44,False,False,,,PASS
+TC03,Normal Tillering,300,0.60,2.00,Tillering,86.78,86.78,86.78,86.78,173.57,173.57,False,False,,,PASS
+TC04,Normal Jointing,300,0.60,2.00,Jointing,48.70,48.70,48.70,48.70,97.40,97.40,False,False,,,PASS
+TC05,Normal Grain Filling,300,0.60,2.00,Grain Filling,9.47,9.47,9.47,9.47,18.95,18.95,False,False,,,PASS
+TC06,Low nitrogen and carbon above the dose limit,100,0.10,2.00,Crown Root Initiation,165.98,165.98,130.00,130.00,260.00,260.00,True,True,"soil_nitrogen, organic_carbon","soil_nitrogen, organic_carbon",PASS
+TC07,Nitrogen below the training minimum,152,0.65,2.00,Jointing,65.26,65.26,65.26,65.26,130.51,130.51,False,False,soil_nitrogen,soil_nitrogen,PASS
+TC08,Carbon above the training maximum,300,1.30,2.00,Tillering,76.36,76.36,76.36,76.36,152.73,152.73,False,False,organic_carbon,organic_carbon,PASS
+TC09,Soil inputs at or near training boundaries,153,0.20,2.00,Sowing,108.16,108.16,108.16,108.16,216.31,216.31,False,False,,,PASS
+TC10,Same conditions as TC02 with larger area,300,0.60,4.00,Crown Root Initiation,110.70,110.70,110.70,110.70,442.79,442.79,False,False,,,PASS
